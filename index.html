@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário HTML</title>
+</head>
+<body>
+    <h1>Cadastrar usuários</h1>
+
+    <fieldset><legend>1 Dados pesoais</legend>
+        <form action="">
+
+
+            <label for="nome">Nome: </label>
+            <input type="text" name="txtnome" id="nome" required autofocus>
+
+            <label for="email">Email:</label>
+            <input type="email" name="txtemail" id="email">
+
+            <label for="senha">Senha:</label>
+            <input type="password" name="txtsenha" id="senha" required placehold="Informe a sua senha">
+
+            <label for="confirma senha">Confirma senha: </label>
+            <input type="password" name="txtconfirmasenha" id="confirmasenha" required placehold="Confirme a sua senha">
+
+            <label for="idade">Idade: </label>
+            <input type="radio" name="idade" id="idade">Acima de 17</input>
+            <br>
+            <input type="radio" name="idade" id="idade">Abaixo ou igual a 17</input>
+
+    </fieldset>
+    <fieldset><legend>2 Perfil</legend>
+
+        <label for="descricao">Descrição: </label>
+        <textarea name="descricao" id="descricao" rows="2" cols="20"></textarea>
+
+        <label for="perfiltrabalho">Perfil trabalho:</label>
+        <select name="perfiltrabalho" id="perfiltrabalho">
+            <option value="front-End">Front-End Developer</option>
+            <option value="back-end">Back-End Developer</option>
+            <option value="Analyst">Systems Analyst</option>
+        </select>
+
+        <label for="interesse">Interesse: </label>
+        <input type="checkbox" name="programador" id="interesse1" value="programador">
+        <label for="programador">Programador</label><br>
+        <input type="checkbox" name="design" id="interesse2" value="programador">
+        <label for="design">Design</label><br>
+        <input type="checkbox" name="analista" id="interesse3" value="programador">
+        <label for="analista">Analista</label>
+    </fieldset>
+    <button type="submit">Enviar Dados</button>
+</form>
+    
+</body>
+</html>
